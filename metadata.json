@@ -1,0 +1,6 @@
+{
+  "name": "Compass Career OS",
+  "description": "Personal AI-powered Career OS guiding students from Class 10 and college through career discovery, skill roadmaps, portfolio projects, opportunities, and job readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
